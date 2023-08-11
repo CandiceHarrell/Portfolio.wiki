@@ -9,6 +9,8 @@
 
 # About Peanuts
 
+![](https://github.com/CandiceHarrell/Portfolio/blob/acb2112f7ce4201763e43cbad6d28049cf9d0f32/peanut.jpg)
+
 Here things will be written about the many glories of peanuts
 
 ## History of Peanuts
@@ -30,7 +32,6 @@ Here is a basic description of the magical properties of peanuts.
 | Love Spells | Smash peanuts into a paste and mix with rose oil. Smear it into the nostrils of your beloved. |
 | Money Spells | Rub a banknote with a roasted peanut. Light it on fire and spread the ashes in the Nile. |
 | Curses | Gather 13 three-podded raw peanuts and draw a picture of your victim on each on. Crush 12 at the stroke of midnight. Eat the thirteenth. |
-
 
 # The Dangers of Peanut Magic
 
