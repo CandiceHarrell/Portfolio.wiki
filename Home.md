@@ -1,18 +1,42 @@
-# Heading 1
+# Table of Contents
+1. [About Peanuts](#about-peanuts) 
+2. [History of Peanuts](#history-of-peanuts)
+3. [Anatomy of a Peanut](#anatomy-of-a-peanut)
+4. [How to Use Peanuts for Magic](#how-to-use-peanuts-for-magic)
+5. [Types of Peanut Magic](#types-of-peanut-magic)
+6. [The Dangers of Peanut Magic](#the-dangers-of-peanut-magic)
+7. [Get help with your peanut magic](#get-help-with-your-peanut-magic)
 
-Here is my text.
+# About Peanuts
 
-| **Information type** | **Description** |
+Here things will be written about the many glories of peanuts
+
+## History of Peanuts
+
+Here is a history of Peanuts.
+
+## Anatomy of a Peanut
+
+Here you can see the anatomy of Peanuts.
+
+# How to Use Peanuts for Magic
+
+Here is a basic description of the magical properties of peanuts. 
+
+## Types of Peanut Magic
+
+| Type of Magic | How to Use Peanuts in this Type of Magic |
  --- | ---
-| Concept | Use it to provide conceptual information, answering the question "What is this?" |
-| Task | Use it to provide instructional information, answering the question "How to do this?" |
-| Reference | Use it to provide additional information, such as a table with reference values, or additional information |
+| Love Spells | Smash peanuts into a paste and mix with rose oil. Smear it into the nostrils of your beloved. |
+| Money Spells | Rub a banknote with a roasted peanut. Light it on fire and spread the ashes in the Nile. |
+| Curses | Gather 13 three-podded raw peanuts and draw a picture of your victim on each on. Crush 12 at the stroke of midnight. Eat the thirteenth. |
 
 
-## Heading 2
+# The Dangers of Peanut Magic
 
 Here is some more text.
 
-### Heading 3
+## Get help with your peanut magic
 
-[candicenharrell@gmail.com](mailto:candicenharrell@gmail.com)
+Please email me at [candicenharrell@gmail.com](mailto:candicenharrell@gmail.com). Do not delay! Your very life is at stake!
+
