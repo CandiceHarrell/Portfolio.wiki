@@ -41,3 +41,9 @@ Here is some more text.
 
 Please email me at [candicenharrell@gmail.com](mailto:candicenharrell@gmail.com). Do not delay! Your very life is at stake!
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=8T6UxYd8-hY">
+         <img src="https://img.youtube.com/vi/8T6UxYd8-hY/0.jpg" style="width:100%;">
+      </a>
+</div>
+
