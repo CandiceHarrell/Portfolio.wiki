@@ -9,7 +9,7 @@
 
 # About Peanuts
 
-![](https://github.com/CandiceHarrell/Portfolio/blob/acb2112f7ce4201763e43cbad6d28049cf9d0f32/peanut.jpg)
+![](https://github.com/CandiceHarrell/Portfolio/blob/9956853546ee0999fe8776c976335794b079ed9f/peanut.jpg)
 
 Here things will be written about the many glories of peanuts
 
