@@ -15,7 +15,7 @@ APIs are used to:
 * **Provide more functionality** through widgets or virtual assistants, like Alexa or Siri.
 * **Protect confidential data** by required protocols or permissions.
 
-## Understand how API platforms can benefit your business
+## Understand how API platforms benefit your business
 
 Using an API platform to manage both internal and 3rd party APIs their teams use, businesses are in control of the APIs their teams use, from design to publication. Because APIs are made for connectivity, API platforms work with existing systems and workflows, integrating with CI/CD pipelines, source code management software, and cloud infrastructure. 
 
