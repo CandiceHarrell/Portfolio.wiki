@@ -11,13 +11,15 @@ Notion provides a platform where you can:
 
 
 ### Example
-You can use Notion to keep track of all of your college class schedules, assignment due dates, tasks, reading lists, links to documents, and semester progress. You can start with one simple page, and from there, create sub-pages and interactivity between them.
+You can use Notion to keep track of all of your college class schedules, assignment due dates, tasks, reading lists, links to documents, and semester progress. You can start with one simple page, and from there, create subpages and interactivity between them.
 
 ## Create your first Notion page
 ### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+You can create a new page in Notion in a few steps.
+
 ### Prerequisites
-_In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
+To create a new page in Notion, you first have to sign up for a Notion account. 
+ 
 ### Steps
 1. In the bottom of the sidebar on the left, click **Add a new page**.
 2. In the new page that opens, select **Empty Page**.
