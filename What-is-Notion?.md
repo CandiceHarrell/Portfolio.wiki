@@ -21,10 +21,10 @@ _In this section provide information on the steps, knowledge, or artifacts that 
 ### Steps
 1. In the bottom of the sidebar on the left, click **Add a new page**.
 2. In the new page that opens, select **Empty Page**.
-    **Tip:** You can select other types of pages to create, like "Database" or "Template."
+    <br>**Tip:** You can select other types of pages to create, like "Database" or "Template."
 3. Near the top where it says "Untitled," enter the title you want to give your page.
 4. Click below the title and start typing to add content. 
-    **Tip:** To find different types of content you can add, type "/" and a list appears.
+    <br>**Tip:** To find different types of content you can add, type "/" and a list appears.
 5. Hover above the page title and click **Add icon** to choose an icon for your page.
 
 ### Result
