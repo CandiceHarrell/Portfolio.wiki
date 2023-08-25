@@ -33,11 +33,13 @@ You can find your new page in the sidebar on the left. Any changes you make to y
 ### Example
 Any main pages you create will show in your sidebar. If you create pages within main pages (subpages), click the down arrow to find them in the sidebar.
 
+![Image shows Notion sidebar with page and subpage](https://github.com/CandiceHarrell/Portfolio/blob/36ee190036f42557178f7152d0c99faaf4e19927/Notion%20Github.png)
 
 ## Reference
 ### Summary
-You can create different types of pages in Notion.
+You can create different types of pages in Notion, such as databases or templates.
 
 ### Learn about different types of pages
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+- [The Ultimate Guide to Templates in Notion](https://www.notion.so/help/guides/the-ultimate-guide-to-notion-templates)
+- [Intro to Databases](https://www.notion.so/help/intro-to-databases)
 
