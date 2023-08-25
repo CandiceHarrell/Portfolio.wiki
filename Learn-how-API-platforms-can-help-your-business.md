@@ -1,4 +1,3 @@
-# Learn how API platforms can help your business
 
 With API platforms like Workato, you can build, publish, manage, and use APIs to improve your business.
 
